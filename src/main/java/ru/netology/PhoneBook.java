@@ -2,6 +2,8 @@ package ru.netology;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Set;
+import java.util.TreeSet;
 
 public class PhoneBook {
     private Map<String, String> numberToName = new HashMap<>();
@@ -21,5 +23,13 @@ public class PhoneBook {
 
     public String findByName(String name){
         return nameToNumber.get(name);
+    }
+
+    public Set<String> printAllNames(){
+        Set<String> nameSorting = new TreeSet<>(nameToNumber.keySet());
+        for (String name : nameSorting){
+            System.out.println(name);
+        }
+        return nameSorting;
     }
 }
