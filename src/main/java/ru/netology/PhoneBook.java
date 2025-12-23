@@ -7,4 +7,8 @@ public class PhoneBook {
         contact++;
         return contact;
     }
+
+    public String findByNumber(String phoneNumber){
+        return null;
+    }
 }
