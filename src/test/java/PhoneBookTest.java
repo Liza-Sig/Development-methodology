@@ -1,2 +1,13 @@
+import org.junit.jupiter.api.Test;
+import ru.netology.PhoneBook;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 public class PhoneBookTest {
+    @Test
+    public void testAdd(){
+        PhoneBook book = new PhoneBook();
+        int result = book.add("Anna", "89618951568");
+        assertEquals(1, result);
+    }
 }
