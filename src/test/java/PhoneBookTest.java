@@ -17,4 +17,11 @@ public class PhoneBookTest {
         String name = phoneBook.findByNumber("89618951568");
         assertEquals("Anna", name);
     }
+    @Test
+    public void findByName(){
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Anna", "89618951568");
+        String number = phoneBook.findByName("Anna");
+        assertEquals("89618951568", number);
+    }
 }
